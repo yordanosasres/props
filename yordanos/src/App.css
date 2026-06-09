@@ -1,0 +1,99 @@
+/* አጠቃላይ ገጽታ */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc;
+  margin: 0;
+  padding: 40px 20px;
+  color: #334155;
+}
+
+.app-container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.main-title {
+
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+/* ከርዕሱ ስር የሚሰመር ውብ መስመር */
+.main-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background-color: #3b82f6;
+  border-radius: 2px;
+}
+
+/* የኮርስ ካርድ አጠቃላይ ዲዛይን */
+.course-card {
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.course-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* የኮርሱ ስም ስታይል */
+.course-title {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #1e293b;
+}
+
+/* የሚፈጅበት ጊዜ ስታይል */
+.course-duration {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+}
+
+/* ሁኔታውን የሚያሳይ ባጅ (Badge) */
+.status-badge {
+  align-self: flex-start;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* ኮርሱ ክፍት ሲሆን የሚኖረው ከለር */
+.course-available {
+  background-color: #f0fdf4;
+  border: 5px solid #22c55e;
+}
+.badge-available {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+/* ኮርሱ ሲዘጋ የሚኖረው ከለር */
+.course-closed {
+  background-color: #f2fef2;
+  border-left: 5px solid #ef4444;
+}
+.badge-closed {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
